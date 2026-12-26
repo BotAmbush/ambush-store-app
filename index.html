@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Ambush Store · BotAmbush Labs</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(100% - 42px,880px);font:17px/1.6 system-ui,Arial,sans-serif;background:#090e11;color:#f5fff7}a{color:#96fbb8;text-underline-offset:4px}header,footer{display:flex;gap:14px;align-items:center;justify-content:space-between;padding:26px 0}header{border-bottom:1px solid #26352e}header a,button{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600}button{cursor:pointer;background:#121d1c;color:white;border:1px solid #43534c;font-size:16px;border-radius:28px;padding:8px 16px}main{max-width:720px;padding:clamp(20px,6vw,60px) 0}h1{font-size:clamp(35px,6vw,64px);line-height:1.12;letter-spacing:-.03em;margin:10px 0 20px}h2{font-size:23px;line-height:1.3;margin:34px 0 6px}p{color:#cfdbd5;margin:6px 0 16px}small{color:#95e7a9;font-weight:600}footer{border-top:1px solid #26352e;flex-wrap:wrap;color:#b5c6bc}strong{color:#fff}article>p:first-of-type{font-size:21px;line-height:1.45}section{border-inline-start:3px solid #66fb9d;background:#111d1a;padding:12px 20px;margin:28px 0}section p{margin:0}.he{display:none}html[lang=he] .he{display:block}html[lang=he] .en{display:none}html[lang=he] h1{letter-spacing:0}
+</style>
+</head>
+<body>
+<header><a href="./"><svg width="40" height="40" viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect x="1" y="1" width="42" height="42" rx="12" fill="#61fd9b"/><path stroke="#08170f" stroke-width="4" stroke-linejoin="round" d="M8 34 19 10H25L36 34M22 16V32M16 26L22 32L28 26"/></svg>BotAmbush Labs</a><button type="button" id="lang"><span class="en" lang="he">עברית</span><span class="he" lang="en">English</span></button></header>
+<main>
+<article class="en" lang="en"><small>PRIVATE ANDROID DISTRIBUTION</small>
+<h1>Ambush Store</h1>
+<p>Browse your private Android library, see what changed and choose when to install updates on your phone or tablet.</p>
+<section><p>Access is by invitation. This site provides product information and privacy details. It hosts no packages or private catalogs.</p></section>
+<h2>One library, two ways to connect</h2>
+<p>Open a signed local catalog or connect Google Drive for updates. The desktop publisher places signed releases and a catalog in your Drive. The Android app reads those files to check versions and download updates.</p>
+<h2>You choose when to update</h2>
+<p>Install manually, receive notifications or enable automatic updates for eligible apps. Android may ask you to confirm an installation. You control updates to the store separately.</p>
+<h2>Before connecting Drive</h2>
+<p>Review <a href="./privacy.html">what Ambush Store can access</a>, how long data stays on the device and how to disconnect. For a private support request, contact the person who provided your invitation.</p></article>
+<article class="he" dir="rtl" lang="he"><small>הפצה פרטית ל־ANDROID</small>
+<h1>Ambush Store</h1>
+<p>כל האפליקציות הפרטיות שלך במקום אחד. אפשר לראות מה השתנה בכל גרסה ולבחור מתי לעדכן בטלפון או בטאבלט.</p>
+<section><p>הגישה לחנות היא בהזמנה בלבד. האתר מציג מידע על המוצר ועל הפרטיות. חבילות ההתקנה והקטלוג הפרטי נשארים מחוץ לאתר.</p></section>
+<h2>ספרייה אחת, שתי דרכי חיבור</h2>
+<p>אפשר לפתוח קטלוג מקומי חתום או להתחבר ל־Google Drive. כלי ההפצה במחשב שומר ב־Drive שלך את הגרסאות החתומות והקטלוג. החנות במכשיר קוראת את הקבצים כדי לבדוק גרסאות ולהוריד עדכונים.</p>
+<h2>מתי לעדכן</h2>
+<p>אפשר להתקין ידנית, לקבל התראות או להפעיל עדכונים אוטומטיים לאפליקציות מתאימות. Android עשויה לבקש אישור התקנה. עדכוני החנות עצמה מוגדרים בנפרד.</p>
+<h2>לפני החיבור ל־Drive</h2>
+<p><a href="./privacy.html">מדיניות הפרטיות</a> מסבירה לאילו קבצים יש גישה, מה נשמר במכשיר ואיך להתנתק. לתמיכה פרטית אפשר לפנות למי שסיפק את ההזמנה.</p></article>
+</main>
+<footer>© 2026 BotAmbush Labs<a href="./privacy.html"><span class="en">Privacy policy</span><span class="he">מדיניות פרטיות</span></a></footer>
+<script>
+function show(he){document.documentElement.lang=he?'he':'en';document.documentElement.dir=he?'rtl':'ltr';document.querySelectorAll('a[href^="./"]').forEach(a=>a.hash=he?'he':'en')}
+function selectLanguage(){show(location.hash==='#he'||(!location.hash&&/^(he|iw)/i.test(navigator.language)))}
+document.getElementById('lang').onclick=()=>{location.hash=document.documentElement.lang==='he'?'en':'he'}
+window.onhashchange=selectLanguage;selectLanguage()
+</script>
+</body>
+</html>
